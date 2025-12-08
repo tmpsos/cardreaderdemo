@@ -1,0 +1,9 @@
+# Copy this file to /usr/lib/udev/rules.d/
+# If rules fail to reload automatically, you can refresh udev rules
+# with the command "sudo udevadm control --reload"
+
+#permission for E711 USB devices
+SUBSYSTEM=="usb", ATTRS{idVendor}=="0610", MODE="0666"
+
+#permission for HID devices
+KERNEL=="hidraw[0-9]*",ATTRS{idVendor}=="0610", MODE="0666"

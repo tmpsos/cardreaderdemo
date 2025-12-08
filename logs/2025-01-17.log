@@ -1,0 +1,93 @@
+2025-01-17 15:52:01.165 [INFO] pid: 2010 
+2025-01-17 15:52:01.166 [INFO] (slot-2) # 01 
+2025-01-17 15:52:01.177 [INFO] (slot-2) > 0101 
+2025-01-17 15:52:01.177 [INFO] ctl (slot-0) # ff050000 
+2025-01-17 15:52:01.188 [INFO] ctl (slot-0) > B163009000 
+2025-01-17 15:52:12.186 [INFO] pid: 2010 
+2025-01-17 15:52:13.090 [INFO] (slot-2) # 01 
+2025-01-17 15:52:13.095 [INFO] (slot-2) > 0101 
+2025-01-17 15:52:13.095 [INFO] ctl (slot-0) # ff050000 
+2025-01-17 15:52:13.106 [INFO] ctl (slot-0) > B163009000 
+2025-01-17 15:54:39.141 [INFO] pid: 2010 
+2025-01-17 15:54:39.636 [INFO] (slot-2) # 01 
+2025-01-17 15:54:39.644 [INFO] (slot-2) > 0101 
+2025-01-17 15:54:39.645 [INFO] ctl (slot-0) # ff050000 
+2025-01-17 15:54:39.655 [INFO] ctl (slot-0) > B163009000 
+2025-01-17 15:54:39.741 [INFO] 
+================================== [HTTP Start] ==================================
+URL      : http://yjh-openplat.test.newcapec.cn/openplartform/auth/api/token
+Duration : 84ms
+Request  : 
+{
+	"clientid": "6977502405081653109",
+	"secretid": "7EMcTA67wzt4452Z7sn3k3541Y9U8QEa"
+}
+Response : 
+{
+	"code": "1000004",
+	"message": "不是注册接入者",
+	"success": false
+}
+=================================== [HTTP End] =================================== 
+2025-01-17 15:59:58.762 [INFO] pid: 2010 
+2025-01-17 15:59:58.763 [INFO] (slot-2) # 01 
+2025-01-17 15:59:58.775 [INFO] (slot-2) > 0101 
+2025-01-17 15:59:58.775 [INFO] ctl (slot-0) # ff050000 
+2025-01-17 15:59:58.786 [INFO] ctl (slot-0) > B163009000 
+2025-01-17 15:59:58.825 [INFO] 
+================================== [HTTP Start] ==================================
+URL      : http://yjh-openplat.test.newcapec.cn/openplartform/auth/api/token
+Duration : 38ms
+Request  : 
+{
+	"clientid": "6977502405081653109",
+	"secretid": "7EMcTA67wzt4452Z7sn3k3541Y9U8QEa"
+}
+Response : 
+{
+	"code": "1000004",
+	"message": "不是注册接入者",
+	"success": false
+}
+=================================== [HTTP End] =================================== 
+2025-01-17 16:13:28.482 [INFO] pid: 2010 
+2025-01-17 16:13:28.483 [INFO] (slot-2) # 01 
+2025-01-17 16:13:28.488 [INFO] (slot-2) > 0101 
+2025-01-17 16:13:28.488 [INFO] ctl (slot-0) # ff050000 
+2025-01-17 16:13:28.499 [INFO] ctl (slot-0) > B163009000 
+2025-01-17 16:13:28.525 [INFO] 
+================================== [HTTP Start] ==================================
+URL      : http://yjh-openplat.test.newcapec.cn/openplartform/auth/api/token
+Duration : 25ms
+Request  : 
+{
+	"clientid": "609041250117160859",
+	"secretid": "mNCF96C0tkC06594218Sm8HB3p85t0a1"
+}
+Response : 
+{
+	"message": "SUCCESS",
+	"resultData": {
+		"token": "Bearer eyJhbGciOiJIUzUxMiJ9.eyJjbGllbnRpZCI6IjYwOTA0MTI1MDExNzE2MDg1OSIsInNlY3JldGlkIjoibU5DRjk2QzB0a0MwNjU5NDIxOFNtOEhCM3A4NXQwYTEiLCJleHAiOjE3MzcxMDE3MjgsIm9yZ2lkIjoyfQ.2_9ZKJY5o1vZpIEoefak0vDMGFH3GIQfRk1SbejmKH0eZlxvvWWzfSSwWh5hbdpwFObfUYjojzwlWRmUM-gwAg"
+	},
+	"success": true
+}
+=================================== [HTTP End] =================================== 
+2025-01-17 16:13:28.623 [INFO] 
+================================== [HTTP Start] ==================================
+URL      : http://yjh-openplat.test.newcapec.cn/openplartform/business/getDataReaderParam
+Duration : 97ms
+Request  : 
+{
+	"opertime": "20250117161328",
+	"psamno": "",
+	"reserveddata": ""
+}
+Response : 
+{
+	"error": "Not Found",
+	"path": "/openplartform/business/getDataReaderParam",
+	"status": 404,
+	"timestamp": "2025-01-17T08:13:28.606+00:00"
+}
+=================================== [HTTP End] =================================== 

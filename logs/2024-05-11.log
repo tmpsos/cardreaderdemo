@@ -1,0 +1,720 @@
+2024-05-11 09:46:37.545 [INFO] pid: 2010 
+2024-05-11 09:46:37.545 [INFO] (slot-2) # 01 
+2024-05-11 09:46:37.616 [INFO] (slot-2) > 81000010000079 
+2024-05-11 09:46:37.616 [INFO] ctl (slot-0) # ff050000 
+2024-05-11 09:46:37.627 [INFO] ctl (slot-0) > B181009000 
+2024-05-11 09:46:39.208 [INFO] 
+================================== [HTTP Start] ==================================
+URL      : https://44d310287s.zicp.fun/openplatform/auth/api/token
+Duration : 1558ms
+Request  : 
+{
+	"clientid": "6977502405081653109",
+	"secretid": "7EMcTA67wzt4452Z7sn3k3541Y9U8QEa"
+}
+Response : 
+{
+	"message": "SUCCESS",
+	"resultData": {
+		"token": "Bearer eyJhbGciOiJIUzUxMiJ9.eyJjbGllbnRpZCI6IjY5Nzc1MDI0MDUwODE2NTMxMDkiLCJzZWNyZXRpZCI6IjdFTWNUQTY3d3p0NDQ1Mlo3c24zazM1NDFZOVU4UUVhIiwiZXhwIjoxNzE1NDAxOTcyLCJvcmdpZCI6Mn0.i3At_Jr1DhxNw5R5e1girIUb6oBod9H_PaQBxy2vLp5IAUiJVfhqfAxqh4DiDTOZWGmJt88XsvpNmQOZxEAzhQ"
+	},
+	"success": true
+}
+=================================== [HTTP End] =================================== 
+2024-05-11 09:46:39.208 [WARN] slow api: 
+================================== [HTTP Start] ==================================
+URL      : https://44d310287s.zicp.fun/openplatform/auth/api/token
+Duration : 1558ms
+Request  : 
+{
+	"clientid": "6977502405081653109",
+	"secretid": "7EMcTA67wzt4452Z7sn3k3541Y9U8QEa"
+}
+Response : 
+{
+	"message": "SUCCESS",
+	"resultData": {
+		"token": "Bearer eyJhbGciOiJIUzUxMiJ9.eyJjbGllbnRpZCI6IjY5Nzc1MDI0MDUwODE2NTMxMDkiLCJzZWNyZXRpZCI6IjdFTWNUQTY3d3p0NDQ1Mlo3c24zazM1NDFZOVU4UUVhIiwiZXhwIjoxNzE1NDAxOTcyLCJvcmdpZCI6Mn0.i3At_Jr1DhxNw5R5e1girIUb6oBod9H_PaQBxy2vLp5IAUiJVfhqfAxqh4DiDTOZWGmJt88XsvpNmQOZxEAzhQ"
+	},
+	"success": true
+}
+=================================== [HTTP End] =================================== 
+2024-05-11 09:46:40.682 [INFO] 
+================================== [HTTP Start] ==================================
+URL      : https://44d310287s.zicp.fun/openplatform/business/getDataReaderParam
+Duration : 1471ms
+Request  : 
+{
+	"opertime": "20240511094639",
+	"psamno": "000010000079",
+	"reserveddata": ""
+}
+Response : 
+{
+	"error": "Internal Server Error",
+	"message": "GENERAL",
+	"status": 500,
+	"timestamp": "2024-05-11T01:46:15.185+0000"
+}
+=================================== [HTTP End] =================================== 
+2024-05-11 09:46:40.682 [WARN] slow api: 
+================================== [HTTP Start] ==================================
+URL      : https://44d310287s.zicp.fun/openplatform/business/getDataReaderParam
+Duration : 1471ms
+Request  : 
+{
+	"opertime": "20240511094639",
+	"psamno": "000010000079",
+	"reserveddata": ""
+}
+Response : 
+{
+	"error": "Internal Server Error",
+	"message": "GENERAL",
+	"status": 500,
+	"timestamp": "2024-05-11T01:46:15.185+0000"
+}
+=================================== [HTTP End] =================================== 
+2024-05-11 09:46:50.352 [INFO] pid: 2010 
+2024-05-11 09:46:50.352 [INFO] (slot-2) # 01 
+2024-05-11 09:46:50.426 [INFO] (slot-2) > 81000010000079 
+2024-05-11 09:46:50.426 [INFO] ctl (slot-0) # ff050000 
+2024-05-11 09:46:50.436 [INFO] ctl (slot-0) > B181009000 
+2024-05-11 09:46:50.668 [INFO] 
+================================== [HTTP Start] ==================================
+URL      : https://44d310287s.zicp.fun/openplatform/auth/api/token
+Duration : 229ms
+Request  : 
+{
+	"clientid": "6977502405081653109",
+	"secretid": "7EMcTA67wzt4452Z7sn3k3541Y9U8QEa"
+}
+Response : 
+{
+	"message": "SUCCESS",
+	"resultData": {
+		"token": "Bearer eyJhbGciOiJIUzUxMiJ9.eyJjbGllbnRpZCI6IjY5Nzc1MDI0MDUwODE2NTMxMDkiLCJzZWNyZXRpZCI6IjdFTWNUQTY3d3p0NDQ1Mlo3c24zazM1NDFZOVU4UUVhIiwiZXhwIjoxNzE1NDAxOTg0LCJvcmdpZCI6Mn0.XY2FXfrCr5kwADzztF3L2-0bgnExwyTaIWztdqiY5tUyIf5Oc35kG8tBrKGpxXFNmTL8USE2YFn4Syb2EAM5GQ"
+	},
+	"success": true
+}
+=================================== [HTTP End] =================================== 
+2024-05-11 09:46:51.301 [INFO] 
+================================== [HTTP Start] ==================================
+URL      : https://44d310287s.zicp.fun/openplatform/business/getDataReaderParam
+Duration : 631ms
+Request  : 
+{
+	"opertime": "20240511094650",
+	"psamno": "000010000079",
+	"reserveddata": ""
+}
+Response : 
+{
+	"error": "Internal Server Error",
+	"message": "GENERAL",
+	"status": 500,
+	"timestamp": "2024-05-11T01:46:25.576+0000"
+}
+=================================== [HTTP End] =================================== 
+2024-05-11 09:50:31.356 [INFO] pid: 2010 
+2024-05-11 09:50:31.356 [INFO] (slot-2) # 01 
+2024-05-11 09:50:31.430 [INFO] (slot-2) > 81000010000079 
+2024-05-11 09:50:31.430 [INFO] ctl (slot-0) # ff050000 
+2024-05-11 09:50:31.441 [INFO] ctl (slot-0) > B181009000 
+2024-05-11 09:50:31.846 [INFO] 
+================================== [HTTP Start] ==================================
+URL      : https://44d310287s.zicp.fun/openplatform/auth/api/token
+Duration : 403ms
+Request  : 
+{
+	"clientid": "6977502405081653109",
+	"secretid": "7EMcTA67wzt4452Z7sn3k3541Y9U8QEa"
+}
+Response : 
+{
+	"message": "SUCCESS",
+	"resultData": {
+		"token": "Bearer eyJhbGciOiJIUzUxMiJ9.eyJjbGllbnRpZCI6IjY5Nzc1MDI0MDUwODE2NTMxMDkiLCJzZWNyZXRpZCI6IjdFTWNUQTY3d3p0NDQ1Mlo3c24zazM1NDFZOVU4UUVhIiwiZXhwIjoxNzE1NDAyMjA1LCJvcmdpZCI6Mn0.ga582tVypZAI1SRGKq786uZ9icNWUDQVSaKmd_nrqj9pKWf1qRc08p7Qi-iF-D_j0EjALUY9w1zQWtRlVVNcGQ"
+	},
+	"success": true
+}
+=================================== [HTTP End] =================================== 
+2024-05-11 09:50:33.265 [INFO] 
+================================== [HTTP Start] ==================================
+URL      : https://44d310287s.zicp.fun/openplatform/business/getDataReaderParam
+Duration : 1417ms
+Request  : 
+{
+	"opertime": "20240511095031",
+	"psamno": "000010000079",
+	"reserveddata": ""
+}
+Response : 
+{
+	"error": "Gateway Timeout",
+	"message": "com.netflix.zuul.exception.ZuulException: Hystrix Readed time out",
+	"status": 504,
+	"timestamp": "2024-05-11T01:50:07.682+0000"
+}
+=================================== [HTTP End] =================================== 
+2024-05-11 09:50:33.265 [WARN] slow api: 
+================================== [HTTP Start] ==================================
+URL      : https://44d310287s.zicp.fun/openplatform/business/getDataReaderParam
+Duration : 1417ms
+Request  : 
+{
+	"opertime": "20240511095031",
+	"psamno": "000010000079",
+	"reserveddata": ""
+}
+Response : 
+{
+	"error": "Gateway Timeout",
+	"message": "com.netflix.zuul.exception.ZuulException: Hystrix Readed time out",
+	"status": 504,
+	"timestamp": "2024-05-11T01:50:07.682+0000"
+}
+=================================== [HTTP End] =================================== 
+2024-05-11 09:50:36.897 [INFO] pid: 2010 
+2024-05-11 09:50:36.897 [INFO] (slot-2) # 01 
+2024-05-11 09:50:36.972 [INFO] (slot-2) > 81000010000079 
+2024-05-11 09:50:36.973 [INFO] ctl (slot-0) # ff050000 
+2024-05-11 09:50:36.983 [INFO] ctl (slot-0) > B181009000 
+2024-05-11 09:50:37.366 [INFO] 
+================================== [HTTP Start] ==================================
+URL      : https://44d310287s.zicp.fun/openplatform/auth/api/token
+Duration : 377ms
+Request  : 
+{
+	"clientid": "6977502405081653109",
+	"secretid": "7EMcTA67wzt4452Z7sn3k3541Y9U8QEa"
+}
+Response : 
+{
+	"message": "SUCCESS",
+	"resultData": {
+		"token": "Bearer eyJhbGciOiJIUzUxMiJ9.eyJjbGllbnRpZCI6IjY5Nzc1MDI0MDUwODE2NTMxMDkiLCJzZWNyZXRpZCI6IjdFTWNUQTY3d3p0NDQ1Mlo3c24zazM1NDFZOVU4UUVhIiwiZXhwIjoxNzE1NDAyMjEwLCJvcmdpZCI6Mn0.5rficUKTG5ORcf8yQn2Rz4fa21hwVfAfwT9U7tsGNb4stHEORmHnjRrgZeIBvcS3JrY1hqTepCsLS4hXpQaGfg"
+	},
+	"success": true
+}
+=================================== [HTTP End] =================================== 
+2024-05-11 09:50:37.892 [INFO] 
+================================== [HTTP Start] ==================================
+URL      : https://44d310287s.zicp.fun/openplatform/business/getDataReaderParam
+Duration : 524ms
+Request  : 
+{
+	"opertime": "20240511095037",
+	"psamno": "000010000079",
+	"reserveddata": ""
+}
+Response : 
+{
+	"message": "0",
+	"resultData": "93C87AF518E020EC286D287028E79DD30FDF133787C69BA3D2CB46839320DB287A523F13A639E946138E6656551F29DC805AC1DED8B9B3D28AD2ADBF0AF42BDD23E4CD729C43D9D5E840EB5DA7A27CA2299B176ADEDA8765F4F427C621A54F554DDAC793744C2BD5FD1A1AC7080EAB95D9DE70029F4B54C286E27571C7C1C4BE135E719A2B2451005334A626EB7A47033381D5E7C1E836CDA60C67A6F3D0D72D9A615B9AC4D5206FB99DF468E87FA740F6FFB9A1D72EB394F252568B2A29227FE48AF10619C6509461D2186994A30142",
+	"success": true
+}
+=================================== [HTTP End] =================================== 
+2024-05-11 09:50:37.893 [INFO] 参数密文: b3d4b2fd8da09398294f71c2a0b58e32438d86a5860a8c860422e39610bf648b 
+2024-05-11 09:50:37.893 [INFO] (slot-1) # 3000000010000079B3D4B2FD8DA09398294F71C2A0B58E32438D86A5860A8C860422E39610BF648B96BBEB33 
+2024-05-11 09:50:38.256 [INFO] (slot-1) > B000001000007990008ADADB48 
+2024-05-11 09:50:38.256 [INFO] (slot-1) # 11000010000079 
+2024-05-11 09:50:38.828 [INFO] (slot-1) > 910000100000790163CEBCE7704C80FCCF2AE479A213E613E89BB348 
+2024-05-11 09:50:39.434 [INFO] 
+================================== [HTTP Start] ==================================
+URL      : https://44d310287s.zicp.fun/openplatform/business/getIdentityInfo
+Duration : 597ms
+Request  : 
+{
+	"cardid": "00000000",
+	"encryptedvalue": "63CEBCE7704C80FCCF2AE479A213E613",
+	"mac": "E89BB348",
+	"merchantno": "243000004",
+	"poscode": "1001",
+	"psamno": "000010000079",
+	"typexk": "true"
+}
+Response : 
+{
+	"message": "0",
+	"resultData": "7CD09393A8170319F491CAC6393A4A1662BBD7386ED075A8BBE70D9F1A8F26A2862C39FB40DBC736C96771B959B6033FE57FACFF69BD332E58B38017D9A2B5B2BDEF672CC413E4DFAC20383B2D1A0ED0",
+	"success": true
+}
+=================================== [HTTP End] =================================== 
+2024-05-11 09:50:39.434 [INFO] 解密寻卡信息成功, &{Operdata:11220002AA01000000026098B6072000 Opertime:20240511095013 Idserial: Username: Cardid: Cardno:0 Cardsysno:} 
+2024-05-11 09:50:39.435 [INFO] (slot-1) # 1200001000007911220002202405110950390000000000EB28B3E4 
+2024-05-11 09:50:39.798 [INFO] (slot-1) > 9200001000007990006E9020A75C891B112D9FB9D85699C90B2D9FB9D85699C90B2D9FB9D85699C90B2D9FB9D85699C90B2D9FB9D85699C90BB6DAC051FE583FA0F42C535DF8BE4E593ACCDEF905DB94E2C2D5939054C77ADB32392797017F1DBABA5C462848C1BAF3C8EDBD1C6A5148272D9FB9D85699C90B1621D4EE 
+2024-05-11 09:50:40.127 [INFO] 
+================================== [HTTP Start] ==================================
+URL      : https://44d310287s.zicp.fun/openplatform/business/getIdentityInfo
+Duration : 328ms
+Request  : 
+{
+	"cardid": "287440898",
+	"encryptedvalue": "6E9020A75C891B112D9FB9D85699C90B2D9FB9D85699C90B2D9FB9D85699C90B2D9FB9D85699C90B2D9FB9D85699C90BB6DAC051FE583FA0F42C535DF8BE4E593ACCDEF905DB94E2C2D5939054C77ADB32392797017F1DBABA5C462848C1BAF3C8EDBD1C6A5148272D9FB9D85699C90B",
+	"mac": "1621D4EE",
+	"merchantno": "243000004",
+	"poscode": "1001",
+	"psamno": "000010000079",
+	"typexk": "false"
+}
+Response : 
+{
+	"message": "MAC值验证不正确",
+	"resultData": "F8624ABBAEA5E82FACE8FB2EDDB5F7D9",
+	"success": false
+}
+=================================== [HTTP End] =================================== 
+2024-05-11 09:50:40.127 [WARN] 验证身份异常, status=0, message=MAC值验证不正确, resultdata={} 
+2024-05-11 10:06:03.996 [INFO] pid: 2010 
+2024-05-11 10:06:03.996 [INFO] (slot-2) # 01 
+2024-05-11 10:06:04.076 [INFO] (slot-2) > 81000010000079 
+2024-05-11 10:06:04.076 [INFO] ctl (slot-0) # ff050000 
+2024-05-11 10:06:04.086 [INFO] ctl (slot-0) > B181009000 
+2024-05-11 10:06:04.455 [INFO] 
+================================== [HTTP Start] ==================================
+URL      : https://44d310287s.zicp.fun/openplatform/auth/api/token
+Duration : 358ms
+Request  : 
+{
+	"clientid": "6977502405081653109",
+	"secretid": "7EMcTA67wzt4452Z7sn3k3541Y9U8QEa"
+}
+Response : 
+{
+	"message": "SUCCESS",
+	"resultData": {
+		"token": "Bearer eyJhbGciOiJIUzUxMiJ9.eyJjbGllbnRpZCI6IjY5Nzc1MDI0MDUwODE2NTMxMDkiLCJzZWNyZXRpZCI6IjdFTWNUQTY3d3p0NDQ1Mlo3c24zazM1NDFZOVU4UUVhIiwiZXhwIjoxNzE1NDAzMTM3LCJvcmdpZCI6Mn0.kE8E_QG29HcV47nZHdNa8_d6d7Xdml_bM5ITJx8ObeGgwKkv69DffpGqFpqyosVOsgWvQXfZeRYAIixlD6sTKA"
+	},
+	"success": true
+}
+=================================== [HTTP End] =================================== 
+2024-05-11 10:06:06.067 [INFO] 
+================================== [HTTP Start] ==================================
+URL      : https://44d310287s.zicp.fun/openplatform/business/getDataReaderParam
+Duration : 1608ms
+Request  : 
+{
+	"opertime": "20240511100604",
+	"psamno": "000010000079",
+	"reserveddata": ""
+}
+Response : 
+{
+	"error": "Gateway Timeout",
+	"message": "com.netflix.zuul.exception.ZuulException: Hystrix Readed time out",
+	"status": 504,
+	"timestamp": "2024-05-11T02:05:40.426+0000"
+}
+=================================== [HTTP End] =================================== 
+2024-05-11 10:06:06.067 [WARN] slow api: 
+================================== [HTTP Start] ==================================
+URL      : https://44d310287s.zicp.fun/openplatform/business/getDataReaderParam
+Duration : 1608ms
+Request  : 
+{
+	"opertime": "20240511100604",
+	"psamno": "000010000079",
+	"reserveddata": ""
+}
+Response : 
+{
+	"error": "Gateway Timeout",
+	"message": "com.netflix.zuul.exception.ZuulException: Hystrix Readed time out",
+	"status": 504,
+	"timestamp": "2024-05-11T02:05:40.426+0000"
+}
+=================================== [HTTP End] =================================== 
+2024-05-11 10:06:08.844 [INFO] pid: 2010 
+2024-05-11 10:06:08.845 [INFO] (slot-2) # 01 
+2024-05-11 10:06:08.918 [INFO] (slot-2) > 81000010000079 
+2024-05-11 10:06:08.918 [INFO] ctl (slot-0) # ff050000 
+2024-05-11 10:06:08.929 [INFO] ctl (slot-0) > B181009000 
+2024-05-11 10:06:09.134 [INFO] 
+================================== [HTTP Start] ==================================
+URL      : https://44d310287s.zicp.fun/openplatform/auth/api/token
+Duration : 202ms
+Request  : 
+{
+	"clientid": "6977502405081653109",
+	"secretid": "7EMcTA67wzt4452Z7sn3k3541Y9U8QEa"
+}
+Response : 
+{
+	"message": "SUCCESS",
+	"resultData": {
+		"token": "Bearer eyJhbGciOiJIUzUxMiJ9.eyJjbGllbnRpZCI6IjY5Nzc1MDI0MDUwODE2NTMxMDkiLCJzZWNyZXRpZCI6IjdFTWNUQTY3d3p0NDQ1Mlo3c24zazM1NDFZOVU4UUVhIiwiZXhwIjoxNzE1NDAzMTQyLCJvcmdpZCI6Mn0.BPZWm1957LAip1uKFyrxRVZBnwHnN_NCTvSiMA0ie9ncuCrLoDhc_zPQRtWQPsyB9dwEWov_azM_T64uUOUYRA"
+	},
+	"success": true
+}
+=================================== [HTTP End] =================================== 
+2024-05-11 10:06:09.586 [INFO] 
+================================== [HTTP Start] ==================================
+URL      : https://44d310287s.zicp.fun/openplatform/business/getDataReaderParam
+Duration : 439ms
+Request  : 
+{
+	"opertime": "20240511100609",
+	"psamno": "000010000079",
+	"reserveddata": ""
+}
+Response : 
+{
+	"message": "0",
+	"resultData": "93C87AF518E020EC286D287028E79DD30FDF133787C69BA3D2CB46839320DB287A523F13A639E946138E6656551F29DC805AC1DED8B9B3D28AD2ADBF0AF42BDD23E4CD729C43D9D5E840EB5DA7A27CA2299B176ADEDA8765F4F427C621A54F554DDAC793744C2BD5FD1A1AC7080EAB95D9DE70029F4B54C286E27571C7C1C4BE135E719A2B2451005334A626EB7A47038DAF65166992107795326160BE1D0FC10DD6174979C9124D525EA858B764F95A479EDBC562EFB4F62A781EFE091B8CEF7943783D9A3B70EF9DE90E911DE77A37",
+	"success": true
+}
+=================================== [HTTP End] =================================== 
+2024-05-11 10:06:09.586 [INFO] 参数密文: b3d4b2fd8da09398294f71c2a0b58e32438d86a5860a8c860422e39610bf648b 
+2024-05-11 10:06:09.586 [INFO] (slot-1) # 3000000010000079B3D4B2FD8DA09398294F71C2A0B58E32438D86A5860A8C860422E39610BF648B96BBEB33 
+2024-05-11 10:06:09.942 [INFO] (slot-1) > B000001000007990008ADADB48 
+2024-05-11 10:06:09.942 [INFO] (slot-1) # 11000010000079 
+2024-05-11 10:06:10.515 [INFO] (slot-1) > 910000100000790163CEBCE7704C80FCCF2AE479A213E613E89BB348 
+2024-05-11 10:06:10.883 [INFO] 
+================================== [HTTP Start] ==================================
+URL      : https://44d310287s.zicp.fun/openplatform/business/getIdentityInfo
+Duration : 354ms
+Request  : 
+{
+	"cardid": "00000000",
+	"encryptedvalue": "63CEBCE7704C80FCCF2AE479A213E613",
+	"mac": "E89BB348",
+	"merchantno": "243000004",
+	"poscode": "1001",
+	"psamno": "000010000079",
+	"typexk": "true"
+}
+Response : 
+{
+	"message": "0",
+	"resultData": "7CD09393A8170319F491CAC6393A4A1662BBD7386ED075A8BBE70D9F1A8F26A2862C39FB40DBC736C96771B959B6033FE57FACFF69BD332E58B38017D9A2B5B2678BD2F788830E78578C3012573E9E91",
+	"success": true
+}
+=================================== [HTTP End] =================================== 
+2024-05-11 10:06:10.883 [INFO] 解密寻卡信息成功, &{Operdata:11220002AA01000000026098B6072000 Opertime:20240511100545 Idserial: Username: Cardid: Cardno:0 Cardsysno:} 
+2024-05-11 10:06:10.883 [INFO] (slot-1) # 120000100000791122000220240511100610000000000082C2C13E 
+2024-05-11 10:06:11.247 [INFO] (slot-1) > 9200001000007990006E9020A75C891B112D9FB9D85699C90B2D9FB9D85699C90B2D9FB9D85699C90B2D9FB9D85699C90B2D9FB9D85699C90BB6DAC051FE583FA0F42C535DF8BE4E593ACCDEF905DB94E2C2D5939054C77ADB32392797017F1DBABA5C462848C1BAF3A92F4DF13566F8A12D9FB9D85699C90BD84C220B 
+2024-05-11 10:06:11.841 [INFO] 
+================================== [HTTP Start] ==================================
+URL      : https://44d310287s.zicp.fun/openplatform/business/getIdentityInfo
+Duration : 592ms
+Request  : 
+{
+	"cardid": "287440898",
+	"encryptedvalue": "6E9020A75C891B112D9FB9D85699C90B2D9FB9D85699C90B2D9FB9D85699C90B2D9FB9D85699C90B2D9FB9D85699C90BB6DAC051FE583FA0F42C535DF8BE4E593ACCDEF905DB94E2C2D5939054C77ADB32392797017F1DBABA5C462848C1BAF3A92F4DF13566F8A12D9FB9D85699C90B",
+	"mac": "D84C220B",
+	"merchantno": "243000004",
+	"poscode": "1001",
+	"psamno": "000010000079",
+	"typexk": "false"
+}
+Response : 
+{
+	"message": "0",
+	"resultData": "761C470F5D0CAEA529637992E1EE59CA573806427A3601D9C75913A05F74175AB01EACBC0D7D70864F914FED1FE06D5CF7D095E98A3D98BA869728FC4572DF4A299E1CF72001E1703757C3DAF3F7EA55B064BB09BA6C8F66380FC625159ABD90C3EFA3C5D140352CF00E7720DB79C4D7757028008ABF2BC54A67A7C78FF1AD5CB34E570B263304D00D16A6D35A5B184B3F7CDB57DDE11E24297BAEE42E3E503FB7B725E1D95DF31CC9E073570379D909",
+	"success": true
+}
+=================================== [HTTP End] =================================== 
+2024-05-11 10:06:11.842 [INFO] 验证身份成功, &{Operdata:D84C220B Opertime:20240511100546 Idserial:202210491 Username:压力测试494 Cardid:287440898 Cardno:1000017 Cardsysno:1100000150580291423} 
+2024-05-11 10:06:11.842 [INFO] (slot-1) # 13000010000079112200026E6577636170656344656D6F32303234303531313130303631310000000000000000000120240511100611004493DC89 
+2024-05-11 10:06:12.150 [INFO] (slot-1) > 930000100000799000ED06FFE38BBB2EA74E42518C3151ABCA5914B32F78D18FFB3DA1283C6A12F8F0F4E2B2926DF80F1FD64EFE4688B4A9C264965AC85177476209F56A2EC5D86C59C3130BAC8855D1BE2D9FB9D85699C90BAD4E70AF 
+2024-05-11 10:06:12.908 [INFO] 
+================================== [HTTP Start] ==================================
+URL      : https://44d310287s.zicp.fun/openplatform/business/getTransactionInfo
+Duration : 747ms
+Request  : 
+{
+	"cardid": "287440898",
+	"encryptedvalue": "ED06FFE38BBB2EA74E42518C3151ABCA5914B32F78D18FFB3DA1283C6A12F8F0F4E2B2926DF80F1FD64EFE4688B4A9C264965AC85177476209F56A2EC5D86C59C3130BAC8855D1BE2D9FB9D85699C90B",
+	"mac": "AD4E70AF",
+	"merchantno": "243000004",
+	"poscode": "1001",
+	"psamno": "000010000079"
+}
+Response : 
+{
+	"message": "0",
+	"resultData": "761C470F5D0CAEA529637992E1EE59CA573806427A3601D9C75913A05F74175A21F431901E6EFAA02F7426DABF3E4DB0A725DC951430BD7F47B4DD2C0B965780C847F1AD05C2BF29EC67C361F9425CB9E552BA0C737EAF6CD5AF687090AB2F87CCEFFC9F0526C888B43843039870E8808742A3D7039C2B2F4DF41FEDA267856DCE3613FB51CECC296420E0B122E5A67171BEF35D75DEA1295266FA0600F77397CF02399ACFFEEB6DC13F3B90472A78B52AA3EF9F5858373A0582214EDB4CE27E6B0CA9DEC5E174F0BAE5766C021C84323C53538FC07F66AA1A847BC4CA48929E2A499D6E09AFF7DB0B3FA1015063A19A07217BBC2AFA3C87172AD356E933C86BA3ABA4A14F98E82845B566A1FA8C8AE5",
+	"success": true
+}
+=================================== [HTTP End] =================================== 
+2024-05-11 10:06:12.909 [INFO] 扣费成功, &{Operdata:AD4E70AF Txdate:20240511100611 Businessjourno:newcapecDemo20240511100611 Txamt:1 Idserial:202210491 Username:压力测试494 Cardno:1000017 Cardsysno:1100000150580291423 Balance:9586 Journro:850} 
+2024-05-11 10:26:55.460 [INFO] pid: 2010 
+2024-05-11 10:26:55.461 [INFO] (slot-2) # 01 
+2024-05-11 10:26:55.536 [INFO] (slot-2) > 81000010000079 
+2024-05-11 10:26:55.537 [INFO] ctl (slot-0) # ff050000 
+2024-05-11 10:26:55.547 [INFO] ctl (slot-0) > B181009000 
+2024-05-11 10:26:55.856 [INFO] 
+================================== [HTTP Start] ==================================
+URL      : https://44d310287s.zicp.fun/openplatform/auth/api/token
+Duration : 305ms
+Request  : 
+{
+	"clientid": "6977502405081653109",
+	"secretid": "7EMcTA67wzt4452Z7sn3k3541Y9U8QEa"
+}
+Response : 
+{
+	"message": "SUCCESS",
+	"resultData": {
+		"token": "Bearer eyJhbGciOiJIUzUxMiJ9.eyJjbGllbnRpZCI6IjY5Nzc1MDI0MDUwODE2NTMxMDkiLCJzZWNyZXRpZCI6IjdFTWNUQTY3d3p0NDQ1Mlo3c24zazM1NDFZOVU4UUVhIiwiZXhwIjoxNzE1NDA0Mzg5LCJvcmdpZCI6Mn0.c1w76aXqT13dkGeYS9pLlWGoGxZ4LgO9fRwJX0nvJID_rAZnkKliEyScWGJIcBDdamNMawubYGv2VweSf_nGfw"
+	},
+	"success": true
+}
+=================================== [HTTP End] =================================== 
+2024-05-11 10:26:56.231 [INFO] 
+================================== [HTTP Start] ==================================
+URL      : https://44d310287s.zicp.fun/openplatform/business/getDataReaderParam
+Duration : 363ms
+Request  : 
+{
+	"opertime": "20240511102655",
+	"psamno": "000010000079",
+	"reserveddata": ""
+}
+Response : 
+{
+	"message": "0",
+	"resultData": "93C87AF518E020EC286D287028E79DD30FDF133787C69BA3D2CB46839320DB287A523F13A639E946138E6656551F29DC805AC1DED8B9B3D28AD2ADBF0AF42BDD23E4CD729C43D9D5E840EB5DA7A27CA2299B176ADEDA8765F4F427C621A54F554DDAC793744C2BD5FD1A1AC7080EAB95D9DE70029F4B54C286E27571C7C1C4BE135E719A2B2451005334A626EB7A47031C2D54D87F71A3383C16D27B3EBA13F630B8C13226EE72AB03DF0E838FE7F78CDC978719802E34FD83DD088E5414DE8837510D0BC7ED71F6CAF307AE057E32BF",
+	"success": true
+}
+=================================== [HTTP End] =================================== 
+2024-05-11 10:26:56.231 [INFO] 参数密文: b3d4b2fd8da09398294f71c2a0b58e32438d86a5860a8c860422e39610bf648b 
+2024-05-11 10:26:56.231 [INFO] (slot-1) # 3000000010000079B3D4B2FD8DA09398294F71C2A0B58E32438D86A5860A8C860422E39610BF648BA1AFB7F8 
+2024-05-11 10:26:56.482 [INFO] (slot-1) > B0000010000079000300000000 
+2024-05-11 10:29:48.680 [INFO] pid: 2010 
+2024-05-11 10:29:48.681 [INFO] (slot-2) # 01 
+2024-05-11 10:29:48.754 [INFO] (slot-2) > 81000010000079 
+2024-05-11 10:29:48.754 [INFO] ctl (slot-0) # ff050000 
+2024-05-11 10:29:48.764 [INFO] ctl (slot-0) > B181009000 
+2024-05-11 10:29:49.314 [INFO] 
+================================== [HTTP Start] ==================================
+URL      : https://44d310287s.zicp.fun/openplatform/auth/api/token
+Duration : 549ms
+Request  : 
+{
+	"clientid": "6977502405081653109",
+	"secretid": "7EMcTA67wzt4452Z7sn3k3541Y9U8QEa"
+}
+Response : 
+{
+	"message": "SUCCESS",
+	"resultData": {
+		"token": "Bearer eyJhbGciOiJIUzUxMiJ9.eyJjbGllbnRpZCI6IjY5Nzc1MDI0MDUwODE2NTMxMDkiLCJzZWNyZXRpZCI6IjdFTWNUQTY3d3p0NDQ1Mlo3c24zazM1NDFZOVU4UUVhIiwiZXhwIjoxNzE1NDA0NTYyLCJvcmdpZCI6Mn0.eE0trgZsktN-I09uDmQmDVoog3ZTw8jJQAPKbXufUy7S3BFprFF4HxEwAh_DIYF97wO8O-gSooPzvopoBquY4A"
+	},
+	"success": true
+}
+=================================== [HTTP End] =================================== 
+2024-05-11 10:29:49.731 [INFO] 
+================================== [HTTP Start] ==================================
+URL      : https://44d310287s.zicp.fun/openplatform/business/getDataReaderParam
+Duration : 414ms
+Request  : 
+{
+	"opertime": "20240511102949",
+	"psamno": "000010000079",
+	"reserveddata": ""
+}
+Response : 
+{
+	"message": "0",
+	"resultData": "93C87AF518E020EC286D287028E79DD30FDF133787C69BA3D2CB46839320DB287A523F13A639E946138E6656551F29DC805AC1DED8B9B3D28AD2ADBF0AF42BDD23E4CD729C43D9D5E840EB5DA7A27CA2299B176ADEDA8765F4F427C621A54F554DDAC793744C2BD5FD1A1AC7080EAB95D9DE70029F4B54C286E27571C7C1C4BE135E719A2B2451005334A626EB7A47034AF0D171FF0CABDD5146D1CEB010C08DD634212A098CC57A2549E48D3BD25B3B7041E7146BA64BE1AE1C1F93E051D62E726AC74210E57A0E3DEF0BF59AAC6568",
+	"success": true
+}
+=================================== [HTTP End] =================================== 
+2024-05-11 10:29:49.731 [INFO] 参数密文: b3d4b2fd8da09398294f71c2a0b58e32438d86a5860a8c860422e39610bf648b 
+2024-05-11 10:29:49.731 [INFO] (slot-1) # 3000000010000079B3D4B2FD8DA09398294F71C2A0B58E32438D86A5860A8C860422E39610BF648BB5E539D5 
+2024-05-11 10:29:49.985 [INFO] (slot-1) > B0000010000079000300000000 
+2024-05-11 11:08:01.372 [INFO] pid: 2010 
+2024-05-11 11:08:01.372 [INFO] (slot-2) # 01 
+2024-05-11 11:08:01.445 [INFO] (slot-2) > 81000010000079 
+2024-05-11 11:08:01.445 [INFO] ctl (slot-0) # ff050000 
+2024-05-11 11:08:01.456 [INFO] ctl (slot-0) > B181009000 
+2024-05-11 11:08:01.726 [INFO] 
+================================== [HTTP Start] ==================================
+URL      : https://44d310287s.zicp.fun/openplatform/auth/api/token
+Duration : 267ms
+Request  : 
+{
+	"clientid": "6977502405081653109",
+	"secretid": "7EMcTA67wzt4452Z7sn3k3541Y9U8QEa"
+}
+Response : 
+{
+	"message": "SUCCESS",
+	"resultData": {
+		"token": "Bearer eyJhbGciOiJIUzUxMiJ9.eyJjbGllbnRpZCI6IjY5Nzc1MDI0MDUwODE2NTMxMDkiLCJzZWNyZXRpZCI6IjdFTWNUQTY3d3p0NDQ1Mlo3c24zazM1NDFZOVU4UUVhIiwiZXhwIjoxNzE1NDA2ODU1LCJvcmdpZCI6Mn0.EtVojWCpLXKdif0KEj71tvtkVwyNZIVFtEThyQ7nks0PWkTPVfzQiDCa8vEf2wdSkfhvO3fGGqaQTX4ui7mPLg"
+	},
+	"success": true
+}
+=================================== [HTTP End] =================================== 
+2024-05-11 11:08:02.325 [INFO] 
+================================== [HTTP Start] ==================================
+URL      : https://44d310287s.zicp.fun/openplatform/business/getDataReaderParam
+Duration : 585ms
+Request  : 
+{
+	"opertime": "20240511110801",
+	"psamno": "000010000079",
+	"reserveddata": ""
+}
+Response : 
+{
+	"message": "0",
+	"resultData": "93C87AF518E020EC286D287028E79DD30FDF133787C69BA3D2CB46839320DB287A523F13A639E946138E6656551F29DC805AC1DED8B9B3D28AD2ADBF0AF42BDD23E4CD729C43D9D5E840EB5DA7A27CA2299B176ADEDA8765F4F427C621A54F554DDAC793744C2BD5FD1A1AC7080EAB95D9DE70029F4B54C286E27571C7C1C4BE135E719A2B2451005334A626EB7A47036DE005A0019A5E9C087559D12FC4F4E84A53051193FC72195B1004F88E807D7EB65682348C1DD480F08A46E7AD112B5226C325602E84EC74A65AC6BBD724F032",
+	"success": true
+}
+=================================== [HTTP End] =================================== 
+2024-05-11 11:08:02.325 [INFO] 参数密文: b3d4b2fd8da09398294f71c2a0b58e32438d86a5860a8c860422e39610bf648b 
+2024-05-11 11:08:02.325 [INFO] (slot-1) # 3000000010000079B3D4B2FD8DA09398294F71C2A0B58E32438D86A5860A8C860422E39610BF648BB5E539D5 
+2024-05-11 11:08:02.576 [INFO] (slot-1) > B0000010000079000300000000 
+2024-05-11 11:10:56.229 [INFO] pid: 2010 
+2024-05-11 11:10:56.229 [INFO] (slot-2) # 01 
+2024-05-11 11:10:56.303 [INFO] (slot-2) > 81000010000079 
+2024-05-11 11:10:56.303 [INFO] ctl (slot-0) # ff050000 
+2024-05-11 11:10:56.314 [INFO] ctl (slot-0) > B181009000 
+2024-05-11 11:10:56.314 [INFO] 参数密文: b3d4b2fd8da09398294f71c2a0b58e32438d86a5860a8c860422e39610bf648b 
+2024-05-11 11:10:56.315 [INFO] (slot-1) # 3000000010000079B3D4B2FD8DA09398294F71C2A0B58E32438D86A5860A8C860422E39610BF648BDB8847CA 
+2024-05-11 11:10:56.569 [INFO] (slot-1) > B0000010000079000300000000 
+2024-05-11 11:11:12.625 [INFO] pid: 2010 
+2024-05-11 11:11:12.625 [INFO] (slot-2) # 01 
+2024-05-11 11:11:12.696 [INFO] (slot-2) > 81000010000079 
+2024-05-11 11:11:14.535 [INFO] ctl (slot-0) # ff050000 
+2024-05-11 11:11:14.542 [INFO] ctl (slot-0) > B181009000 
+2024-05-11 11:11:16.662 [INFO] 参数密文: b3d4b2fd8da09398294f71c2a0b58e32438d86a5860a8c860422e39610bf648b 
+2024-05-11 11:11:16.663 [INFO] (slot-1) # 3000000010000079B3D4B2FD8DA09398294F71C2A0B58E32438D86A5860A8C860422E39610BF648BDB8847CA 
+2024-05-11 11:11:16.918 [INFO] (slot-1) > B0000010000079000300000000 
+2024-05-11 11:11:24.529 [INFO] pid: 2010 
+2024-05-11 11:11:24.529 [INFO] (slot-2) # 01 
+2024-05-11 11:11:24.620 [INFO] (slot-2) > 81000010000079 
+2024-05-11 11:11:27.375 [INFO] ctl (slot-0) # ff050000 
+2024-05-11 11:11:27.419 [INFO] ctl (slot-0) > B181009000 
+2024-05-11 11:11:56.832 [INFO] 参数密文: b3d4b2fd8da09398294f71c2a0b58e32438d86a5860a8c860422e39610bf648b 
+2024-05-11 11:12:17.725 [INFO] pid: 2010 
+2024-05-11 11:12:17.725 [INFO] (slot-2) # 01 
+2024-05-11 11:12:17.797 [INFO] (slot-2) > 81000010000079 
+2024-05-11 11:12:17.797 [INFO] ctl (slot-0) # ff050000 
+2024-05-11 11:12:17.808 [INFO] ctl (slot-0) > B181009000 
+2024-05-11 11:12:23.456 [INFO] 参数密文: b3d4b2fd8da09398294f71c2a0b58e32438d86a5860a8c860422e39610bf648b 
+2024-05-11 11:12:28.675 [INFO] (slot-1) # 3000000010000079B3D4B2FD8DA09398294F71C2A0B58E32438D86A5860A8C860422E39610BF648BDB8847CA 
+2024-05-11 11:12:30.102 [INFO] (slot-1) > B0000010000079000300000000 
+2024-05-11 11:12:34.349 [INFO] pid: 2010 
+2024-05-11 11:12:34.349 [INFO] (slot-2) # 01 
+2024-05-11 11:12:34.426 [INFO] (slot-2) > 81000010000079 
+2024-05-11 11:12:34.429 [INFO] ctl (slot-0) # ff050000 
+2024-05-11 11:12:34.437 [INFO] ctl (slot-0) > B181009000 
+2024-05-11 11:12:40.042 [INFO] 参数密文: b3d4b2fd8da09398294f71c2a0b58e32438d86a5860a8c860422e39610bf648b 
+2024-05-11 11:12:51.245 [INFO] pid: 2010 
+2024-05-11 11:12:51.245 [INFO] (slot-2) # 01 
+2024-05-11 11:12:51.319 [INFO] (slot-2) > 81000010000079 
+2024-05-11 11:12:51.320 [INFO] ctl (slot-0) # ff050000 
+2024-05-11 11:12:51.329 [INFO] ctl (slot-0) > B181009000 
+2024-05-11 11:13:22.674 [INFO] 参数密文: b3d4b2fd8da09398294f71c2a0b58e32438d86a5860a8c860422e39610bf648b 
+2024-05-11 11:13:29.875 [INFO] (slot-1) # 3000000010000079B3D4B2FD8DA09398294F71C2A0B58E32438D86A5860A8C860422E39610BF648BB58E38B0 
+2024-05-11 11:13:31.186 [INFO] (slot-1) > B0000010000079000300000000 
+2024-05-11 11:14:20.441 [INFO] pid: 2010 
+2024-05-11 11:14:20.441 [INFO] (slot-2) # 01 
+2024-05-11 11:14:20.515 [INFO] (slot-2) > 81000010000079 
+2024-05-11 11:14:20.515 [INFO] ctl (slot-0) # ff050000 
+2024-05-11 11:14:20.526 [INFO] ctl (slot-0) > B181009000 
+2024-05-11 11:14:47.167 [INFO] 参数密文: b3d4b2fd8da09398294f71c2a0b58e32438d86a5860a8c860422e39610bf648b 
+2024-05-11 11:17:02.808 [INFO] pid: 2010 
+2024-05-11 11:17:02.809 [INFO] (slot-2) # 01 
+2024-05-11 11:17:02.878 [INFO] (slot-2) > 81000010000079 
+2024-05-11 11:17:02.878 [INFO] ctl (slot-0) # ff050000 
+2024-05-11 11:17:02.889 [INFO] ctl (slot-0) > B181009000 
+2024-05-11 11:17:05.539 [INFO] 参数密文: b3d4b2fd8da09398294f71c2a0b58e32438d86a5860a8c860422e39610bf648b 
+2024-05-11 11:17:17.987 [INFO] (slot-1) # 3000000010000079B3D4B2FD8DA09398294F71C2A0B58E32438D86A5860A8C860422E39610BF648BE59823A5 
+2024-05-11 11:17:19.129 [INFO] (slot-1) > B0000010000079000300000000 
+2024-05-11 11:17:22.516 [INFO] pid: 2010 
+2024-05-11 11:17:22.517 [INFO] (slot-2) # 01 
+2024-05-11 11:17:22.588 [INFO] (slot-2) > 81000010000079 
+2024-05-11 11:17:22.589 [INFO] ctl (slot-0) # ff050000 
+2024-05-11 11:17:22.599 [INFO] ctl (slot-0) > B181009000 
+2024-05-11 11:17:27.971 [INFO] 参数密文: b3d4b2fd8da09398294f71c2a0b58e32438d86a5860a8c860422e39610bf648b 
+2024-05-11 11:18:20.025 [INFO] pid: 2010 
+2024-05-11 11:18:20.025 [INFO] (slot-2) # 01 
+2024-05-11 11:18:20.101 [INFO] (slot-2) > 81000010000079 
+2024-05-11 11:18:20.102 [INFO] ctl (slot-0) # ff050000 
+2024-05-11 11:18:20.111 [INFO] ctl (slot-0) > B181009000 
+2024-05-11 11:18:22.373 [INFO] 参数密文: b3d4b2fd8da09398294f71c2a0b58e32438d86a5860a8c860422e39610bf648b 
+2024-05-11 11:18:22.844 [INFO] mac数据域: 00000010000079b3d4b2fd8da09398294f71c2a0b58e32438d86a5860a8c860422e39610bf648b 
+2024-05-11 11:18:23.915 [INFO] (slot-1) # 3000000010000079B3D4B2FD8DA09398294F71C2A0B58E32438D86A5860A8C860422E39610BF648BE59823A5 
+2024-05-11 11:18:24.699 [INFO] (slot-1) > B0000010000079000300000000 
+2024-05-11 11:24:35.361 [INFO] pid: 2010 
+2024-05-11 11:24:35.361 [INFO] (slot-2) # 01 
+2024-05-11 11:24:35.430 [INFO] (slot-2) > 81000010000079 
+2024-05-11 11:24:35.432 [INFO] ctl (slot-0) # ff050000 
+2024-05-11 11:24:35.441 [INFO] ctl (slot-0) > B181009000 
+2024-05-11 11:24:39.141 [INFO] 参数密文: b3d4b2fd8da09398294f71c2a0b58e32438d86a5860a8c860422e39610bf648b 
+2024-05-11 11:24:45.707 [INFO] mac数据域: 00000010000079b3d4b2fd8da09398294f71c2a0b58e32438d86a5860a8c860422e39610bf648b 
+2024-05-11 11:26:30.876 [INFO] pid: 2010 
+2024-05-11 11:26:30.877 [INFO] (slot-2) # 01 
+2024-05-11 11:26:30.951 [INFO] (slot-2) > 81000010000079 
+2024-05-11 11:26:30.951 [INFO] ctl (slot-0) # ff050000 
+2024-05-11 11:26:30.962 [INFO] ctl (slot-0) > B181009000 
+2024-05-11 11:26:35.116 [INFO] 参数密文: b3d4b2fd8da09398294f71c2a0b58e32438d86a5860a8c860422e39610bf648b 
+2024-05-11 11:26:36.084 [INFO] mac数据域: 00000010000079b3d4b2fd8da09398294f71c2a0b58e32438d86a5860a8c860422e39610bf648b 
+2024-05-11 11:26:37.629 [INFO] (slot-1) # 3000000010000079B3D4B2FD8DA09398294F71C2A0B58E32438D86A5860A8C860422E39610BF648BB5E539D5 
+2024-05-11 11:26:39.443 [INFO] (slot-1) > B0000010000079000300000000 
+2024-05-11 16:44:37.105 [INFO] pid: 2010 
+2024-05-11 16:44:37.105 [INFO] (slot-2) # 01 
+2024-05-11 16:44:37.175 [INFO] (slot-2) > 81000010000079 
+2024-05-11 16:44:37.175 [INFO] ctl (slot-0) # ff050000 
+2024-05-11 16:44:37.186 [INFO] ctl (slot-0) > B181009000 
+2024-05-11 16:44:37.187 [INFO] 参数密文: b3d4b2fd8da09398294f71c2a0b58e32438d86a5860a8c860422e39610bf648b 
+2024-05-11 16:44:37.188 [INFO] mac数据域: 00000010000079b3d4b2fd8da09398294f71c2a0b58e32438d86a5860a8c860422e39610bf648b 
+2024-05-11 16:44:37.188 [INFO] (slot-1) # 3000000010000079B3D4B2FD8DA09398294F71C2A0B58E32438D86A5860A8C860422E39610BF648BB5E539D5 
+2024-05-11 16:44:37.548 [INFO] (slot-1) > B000001000007990008ADADB48 
+2024-05-11 16:44:37.548 [INFO] (slot-1) # 11000010000079 
+2024-05-11 16:44:38.121 [INFO] (slot-1) > 910000100000790163CEBCE7704C80FCCF2AE479A213E613E89BB348 
+2024-05-11 16:45:39.568 [INFO] pid: 2010 
+2024-05-11 16:45:39.569 [INFO] (slot-2) # 01 
+2024-05-11 16:45:39.639 [INFO] (slot-2) > 81000010000079 
+2024-05-11 16:45:39.640 [INFO] ctl (slot-0) # ff050000 
+2024-05-11 16:45:39.650 [INFO] ctl (slot-0) > B181009000 
+2024-05-11 16:45:44.828 [INFO] pid: 2010 
+2024-05-11 16:45:44.829 [INFO] (slot-2) # 01 
+2024-05-11 16:45:44.923 [INFO] (slot-2) > 81000010000079 
+2024-05-11 16:45:44.923 [INFO] ctl (slot-0) # ff050000 
+2024-05-11 16:45:44.934 [INFO] ctl (slot-0) > B181009000 
+2024-05-11 16:46:50.740 [INFO] pid: 2010 
+2024-05-11 16:46:50.741 [INFO] (slot-2) # 01 
+2024-05-11 16:46:50.810 [INFO] (slot-2) > 81000010000079 
+2024-05-11 16:46:50.811 [INFO] ctl (slot-0) # ff050000 
+2024-05-11 16:46:50.821 [INFO] ctl (slot-0) > B181009000 
+2024-05-11 16:51:45.745 [INFO] pid: 2010 
+2024-05-11 16:51:45.745 [INFO] (slot-2) # 01 
+2024-05-11 16:51:45.849 [INFO] (slot-2) > 81000010000079 
+2024-05-11 16:51:45.849 [INFO] ctl (slot-0) # ff050000 
+2024-05-11 16:51:45.860 [INFO] ctl (slot-0) > B181009000 
+2024-05-11 17:21:06.788 [INFO] pid: 2010 
+2024-05-11 17:21:06.789 [INFO] (slot-2) # 01 
+2024-05-11 17:21:06.866 [INFO] (slot-2) > 81000010000079 
+2024-05-11 17:21:06.867 [INFO] ctl (slot-0) # ff050000 
+2024-05-11 17:21:06.877 [INFO] ctl (slot-0) > B181009000 
+2024-05-11 17:21:12.420 [INFO] pid: 2010 
+2024-05-11 17:21:12.421 [INFO] (slot-2) # 01 
+2024-05-11 17:21:12.496 [INFO] (slot-2) > 81000010000079 
+2024-05-11 17:21:12.496 [INFO] ctl (slot-0) # ff050000 
+2024-05-11 17:21:12.507 [INFO] ctl (slot-0) > B181009000 
+2024-05-11 17:46:47.522 [INFO] pid: 2010 
+2024-05-11 17:46:47.522 [INFO] (slot-2) # 01 
+2024-05-11 17:46:47.600 [INFO] (slot-2) > 81000010000079 
+2024-05-11 17:46:47.600 [INFO] ctl (slot-0) # ff050000 
+2024-05-11 17:46:47.610 [INFO] ctl (slot-0) > B181009000 
+2024-05-11 17:46:52.445 [INFO] pid: 2010 
+2024-05-11 17:46:52.445 [INFO] (slot-2) # 01 
+2024-05-11 17:46:52.517 [INFO] (slot-2) > 81000010000079 
+2024-05-11 17:46:52.517 [INFO] ctl (slot-0) # ff050000 
+2024-05-11 17:46:52.527 [INFO] ctl (slot-0) > B181009000 
+2024-05-11 17:47:19.049 [INFO] pid: 2010 
+2024-05-11 17:47:19.049 [INFO] (slot-2) # 01 
+2024-05-11 17:47:19.120 [INFO] (slot-2) > 81000010000079 
+2024-05-11 17:47:19.120 [INFO] ctl (slot-0) # ff050000 
+2024-05-11 17:47:19.131 [INFO] ctl (slot-0) > B181009000 
+2024-05-11 17:47:23.782 [INFO] pid: 2010 
+2024-05-11 17:47:23.782 [INFO] (slot-2) # 01 
+2024-05-11 17:47:23.858 [INFO] (slot-2) > 81000010000079 
+2024-05-11 17:47:23.858 [INFO] ctl (slot-0) # ff050000 
+2024-05-11 17:47:23.869 [INFO] ctl (slot-0) > B181009000 

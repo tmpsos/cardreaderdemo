@@ -1,0 +1,26 @@
+[logger]
+    # level = "debug"
+    level = "info"
+    path   = "./logs/"
+    # level = "warn"
+
+[debug]
+    api-log = true
+
+# [params]
+#     serverUrl  = "https://44d310287s.zicp.fun/openplatform"
+#     clientid   = "6977502405081653109"
+#     secretid   = "7EMcTA67wzt4452Z7sn3k3541Y9U8QEa"
+#     cryptkey   = "NEWCAPECNEWCAPEC"
+#     merchantno = "243000004"
+#     poscode    = "1001"
+#     timeout    = 3000
+
+[params]
+    serverUrl  = "http://yjh-openplat.test.newcapec.cn/openplartform"
+    clientid   = "609041250117160859"
+    secretid   = "mNCF96C0tkC06594218Sm8HB3p85t0a1"
+    cryptkey   = "1234567812345678"
+    merchantno = "25011716"
+    poscode    = "1001"
+    timeout    = 3000

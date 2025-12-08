@@ -1,0 +1,23 @@
+2024-06-05 18:13:41.267 [INFO] pid: 2010 
+2024-06-05 18:13:41.269 [INFO] (slot-2) # 01 
+2024-06-05 18:13:41.341 [INFO] (slot-2) > 810300F0009488 
+2024-06-05 18:13:41.341 [INFO] ctl (slot-0) # ff050000 
+2024-06-05 18:13:41.351 [INFO] ctl (slot-0) > B181009000 
+2024-06-05 18:13:41.581 [INFO] 
+================================== [HTTP Start] ==================================
+URL      : https://44d310287s.zicp.fun/openplatform/auth/api/token
+Duration : 229ms
+Request  : 
+{
+	"clientid": "6977502405081653109",
+	"secretid": "7EMcTA67wzt4452Z7sn3k3541Y9U8QEa"
+}
+Response : 
+{
+	"error": "Not Found",
+	"message": "No message available",
+	"path": "/openplatform/auth/api/token",
+	"status": 404,
+	"timestamp": 1717582386707
+}
+=================================== [HTTP End] =================================== 
